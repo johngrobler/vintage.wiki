@@ -7,7 +7,7 @@
 2. Update the server configuration to switch from dev tun to dev tap and enable client-to-client.
 3. Update the client configurations to also switch from dev tun to dev tap.
 4. Make sure that both the server and client computers are configured with the correct date and time values and timezone.
-5. Use the OpenVPN GUI on the server and client to connect and troubleshoot any connection issues that may occur:
+5. Use the OpenVPN GUI on the server and clients to connect and troubleshoot any connection issues that may occur:
 
 ![](https://github.com/johngrobler/vintage/blob/main/wiki-images/openvpn-gui.png)
 
