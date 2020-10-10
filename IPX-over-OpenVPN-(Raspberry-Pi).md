@@ -15,7 +15,7 @@
 * Change the tls-auth settings:
 <br />`key-direction 1`<br/>
 `tls-auth 1`<br/>
-* Paste your client keys and certificates.
+* Paste your client keys and certificates.<br/>
 ![](https://github.com/johngrobler/vintage/blob/main/wiki-images/openvpn-client.conf.png)
 9. Create a blank OpenVPN client config file: `sudo touch /etc/openvpn/client.conf; sudo chmod 777 /etc/openvpn/client.conf`
 10. Paste the content of your OpenVPN client config file into /etc/openvpn/client.conf (using WinSCP for example).
@@ -36,5 +36,5 @@
 `sudo brctl show`<br/>
 15. Set the new script as executable: `sudo chmod +x /etc/openvpn/bridge.sh`
 16. Update the rc.local file to autorun the bridge script: `sudo nano /etc/rc.local`
-<br/>`/etc/openvpn/bridge.sh`<br/>
-(Add the above line before exit 0).
+<br/>(Add the above line before exit 0).<br/>
+<br/>`/etc/openvpn/bridge.sh`
