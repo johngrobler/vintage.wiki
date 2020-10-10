@@ -15,7 +15,8 @@
 * Change the tls-auth settings:
 <br />`key-direction 1`<br/>
 `tls-auth 1`<br/>
-* 
+* Paste your client keys and certificates.
+![](https://github.com/johngrobler/vintage/blob/main/wiki-images/openvpn-client.conf.png)
 9. Create a blank OpenVPN client config file: `sudo touch /etc/openvpn/client.conf; sudo chmod 777 /etc/openvpn/client.conf`
 10. Paste the content of your OpenVPN client config file into /etc/openvpn/client.conf (using WinSCP for example).
 11. Test the OpenVPN connection: `sudo openvpn /etc/openvpn/client.conf`
