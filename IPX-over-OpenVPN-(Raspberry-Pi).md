@@ -22,7 +22,7 @@
 11. Test the OpenVPN connection: `sudo openvpn /etc/openvpn/client.conf`
 12. If the VPN connected successfully, install it as a service: `sudo openvpn --config /etc/openvpn/client.conf --daemon`
 <br/>(the VPN will now auto connect on Raspberry Pi startup).
-13. Install bridge utilities: `sudo apt-get install bridge-utils`
+13. Install the bridge utilities package: `sudo apt-get install bridge-utils`
 14. Create a script to auto-start the bridge on boot: `sudo nano /etc/openvpn/bridge.sh`<br/>
 `#!/bin/sh`<br/>
 `sleep 20`<br/>
