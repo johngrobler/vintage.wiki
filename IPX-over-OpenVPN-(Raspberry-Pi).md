@@ -36,5 +36,6 @@
 `sudo brctl show`<br/>
 15. Set the new script as executable: `sudo chmod +x /etc/openvpn/bridge.sh`
 16. Update the rc.local file to autorun the bridge script: `sudo nano /etc/rc.local`
-<br/>(Add the above line before exit 0).<br/>
+<br/>Add the following line above exit 0 to execute on startup:
 <br/>`/etc/openvpn/bridge.sh`
+17. Restart the Raspberry Pi - the Ethernet port should now be bridged with the VPN!
