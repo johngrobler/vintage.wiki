@@ -30,7 +30,8 @@ Alternatively, download this compressed empty 2GB HDD image created in DOSBox-X:
 
 10. Download the three MS-DOS 6.22 floppy disk image files and rename to dos622d1.img, dos622d2.img and dos622d3.img.
 
-10. Transfer the dos.img file and three floppy disk images to your RPi and extract/copy to */home/pi/.dosbox/*
+10. Transfer the dos.img file and three floppy disk images to your RPi and extract/copy to */home/pi/.dosbox/*  
+![](https://github.com/johngrobler/vintage/blob/main/wiki-images/xtsarpi-winscp.png)
 
 11. Add to the bottom of your */home/pi/.dosbox/dosbox-0.74-2.conf* file on the RPi:  
 `imgmount 2 /home/pi/.dosbox/dos.img -size 512,63,64,1023 -fs none`  
