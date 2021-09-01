@@ -64,7 +64,7 @@ Alternatively, download this compressed empty 2GB HDD image created in DOSBox-X:
 
 ![](https://github.com/johngrobler/vintage/blob/main/wiki-images/xtsarpi-interlnk.jpeg)
 
-20. To make DOSBox autostart, re-run `sudo raspi-config` and select System Options > Boot / Auto Login > Console Autologin.  
+20. For DOSBox autostart: re-run `sudo raspi-config` and set System Options > Boot / Auto Login > Console Autologin.  
 Next run `nano ~/.bashrc` and add to the bottom of the file: `dosbox >/dev/null`  
 Reboot your Raspberry Pi and confirm that it now boots directly into DOSBox.
 
