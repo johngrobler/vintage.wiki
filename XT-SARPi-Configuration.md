@@ -23,7 +23,7 @@
 8. If key-presses are registering incorrectly, restart the RPi and set `usescancodes=false` in the config file mentioned above.
 
 9. Generate a blank 2GB hard drive image with a tool such as bximage.exe (from Bochs) or DOSBox-X.  
-Alternatively download this compressed empty 2GB HDD image created in DOSBox-X: [dos.zip](https://github.com/johngrobler/vintage/blob/main/wiki-files/dos.zip)  
+Alternatively, download this compressed empty 2GB HDD image created in DOSBox-X: [dos.zip](https://github.com/johngrobler/vintage/blob/main/wiki-files/dos.zip)  
 `IMGMAKE c:\DOSBox-X\dos.img -t hd_2gig`  
 
 ![](https://github.com/johngrobler/vintage/blob/main/wiki-images/xtsarpi-dosboxx.png)
