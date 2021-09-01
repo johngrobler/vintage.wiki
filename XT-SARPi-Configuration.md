@@ -38,12 +38,6 @@ Alternatively download this compressed empty 2GB HDD image created in DOSBox-X: 
 
 12. Start DOSBox on your RPi which should now boot the the MS-DOS 6.22 Setup program.
 
+13. Finish the MS-DOS 6.22 installation (hit CTRL-F4 to change from the current disk to the next disk in the list).
 
-
-8. From within DOSBox, create a new blank 2GB hard disk image: ``
-
-
-
-5. On your Windows PC, download a copy of bximage.exe from [Bochs](https://bochs.sourceforge.net) (direct link [here](https://github.com/johngrobler/vintage/blob/main/wiki-files/bximage.exe)).
-
-6. 
+14. 
