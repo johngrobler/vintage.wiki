@@ -14,6 +14,23 @@
 
 4. Return the the CLI and execute `ifconfig` to retrieve the wlan0 IP address, connect to this IP via SSH.
 
+5. Update your Raspberry Pi OS installation: `sudo apt update; sudo apt full-upgrade`
+
+6. Install DOSBox: `sudo apt install dosbox`
+
+7. Run `dosbox` directly on the RPi which will create the */home/pi/.dosbox/dosbox-0.74-2.conf* file.
+
+8. If key-presses are registering incorrectly, restart the RPi and set `usescancodes=false` in the config file mentioned above.
+
+9. Generate a blank 2GB hard drive image with a tool such as bximage.exe (from Bochs) or DOSBox-X.  
+Alternatively download this compressed empty 2GB HDD image created in DOSBox-X: [dos.zip](https://github.com/johngrobler/vintage/blob/main/wiki-files/bximage.exe)  
+`IMGMAKE c:\DOSBox-X\dos.img -t hd_2gig`
+
+
+8. From within DOSBox, create a new blank 2GB hard disk image: ``
+
+
+
 5. On your Windows PC, download a copy of bximage.exe from [Bochs](https://bochs.sourceforge.net) (direct link [here](https://github.com/johngrobler/vintage/blob/main/wiki-files/bximage.exe)).
 
 6. 
