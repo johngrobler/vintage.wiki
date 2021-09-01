@@ -24,7 +24,20 @@
 
 9. Generate a blank 2GB hard drive image with a tool such as bximage.exe (from Bochs) or DOSBox-X.  
 Alternatively download this compressed empty 2GB HDD image created in DOSBox-X: [dos.zip](https://github.com/johngrobler/vintage/blob/main/wiki-files/bximage.exe)  
-`IMGMAKE c:\DOSBox-X\dos.img -t hd_2gig`
+`IMGMAKE c:\DOSBox-X\dos.img -t hd_2gig`  
+
+![](https://github.com/johngrobler/vintage/blob/main/wiki-images/xtsarpi-dosboxx.png)
+
+10. Download the three MS-DOS 6.22 floppy disk image files and rename to dos622d1.img, dos622d2.img and dos622d3.img.
+
+10. Transfer the dos.img file and three floppy disk images to your RPi and extract/copy to */home/pi/.dosbox/*
+
+11. Add to the bottom of your */home/pi/.dosbox/dosbox-0.74-2.conf* file on the RPi:  
+`imgmount 2 /home/pi/.dosbox/dos.img -size 512,63,64,1023 -fs none`  
+`boot "/home/pi/.dosbox/dos622d1.img" "/home/pi/.dosbox/dos622d2.img" "/home/pi/.dosbox/dos622d3.img"`
+
+12. Start DOSBox on your RPi which should now boot the the MS-DOS 6.22 Setup program.
+
 
 
 8. From within DOSBox, create a new blank 2GB hard disk image: ``
