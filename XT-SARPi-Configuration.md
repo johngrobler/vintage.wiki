@@ -51,9 +51,10 @@ Alternatively download this compressed empty 2GB HDD image created in DOSBox-X: 
 16. Start DOSBox on the RPi and execute `FDISK /MBR` to remove the special DOSBox-X boot menu for faster bootup.
 
 17. Run `INTERSVR C` on the RPi to start Microsoft Interlnk Server:  
-
+![](https://github.com/johngrobler/vintage/blob/main/wiki-images/xtsarpi-intersvr.jpeg)
 
 18. Update the config.sys file on your DOS PC to load Interlnk:  
 `DEVICE=C:\DOS\INTERLNK.EXE`
 
 19. Connect a serial cable between your DOS PC and the RPi, then reboot your DOS PC:  
+![](https://github.com/johngrobler/vintage/blob/main/wiki-images/xtsarpi-interlnk.jpeg)
