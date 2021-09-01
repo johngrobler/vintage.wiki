@@ -36,8 +36,24 @@ Alternatively download this compressed empty 2GB HDD image created in DOSBox-X: 
 `imgmount 2 /home/pi/.dosbox/dos.img -size 512,63,64,1023 -fs none`  
 `boot "/home/pi/.dosbox/dos622d1.img" "/home/pi/.dosbox/dos622d2.img" "/home/pi/.dosbox/dos622d3.img"`
 
-12. Start DOSBox on your RPi which should now boot the the MS-DOS 6.22 Setup program.
+12. Start DOSBox on your RPi which should now boot the the MS-DOS 6.22 Setup program:  
+![](https://github.com/johngrobler/vintage/blob/main/wiki-images/xtsarpi-floppyboot.jpeg)
 
 13. Finish the MS-DOS 6.22 installation (hit CTRL-F4 to change from the current disk to the next disk in the list).
 
-14. 
+14. Once the installation has completed, update the boot line in */home/pi/.dosbox/dosbox-0.74-2.conf* to boot from drive C:  
+`boot -l c`
+
+15. Also update the config file to either use an USB serial adapter or the RPi built-in UART GPIO pins:  
+`serial1=directserial realport:ttyUSB0` or  
+`serial1=directserial realport:serial0`
+
+16. Start DOSBox on the RPi and execute `FDISK /MBR` to remove the special DOSBox-X boot menu for faster bootup.
+
+17. Run `INTERSVR C` on the RPi to start Microsoft Interlnk Server:  
+
+
+18. Update the config.sys file on your DOS PC to load Interlnk:  
+`DEVICE=C:\DOS\INTERLNK.EXE`
+
+19. Connect a serial cable between your DOS PC and the RPi, then reboot your DOS PC:  
