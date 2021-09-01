@@ -70,4 +70,8 @@ Reboot your Raspberry Pi and confirm that it now boots directly into DOSBox.
 
 21. Now while in DOSBox, edit the AUTOEXEC.BAT file and add `INTERSVR C` to the bottom.
 
-22. 
+22.  
+...mounting of image file:  
+`mkdir /home/pi/.dosbox/dos`  
+`sudo mount -t msdos -o loop,offset=32256 dos.img /home/pi/.dosbox/dos -o rw,uid=pi,gid=pi`  
+`sudo umount /home/pi/.dosbox/dos`  
